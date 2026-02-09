@@ -1,16 +1,33 @@
-## Hi there 👋
+Меня зовут Oksana, и я активно погружаюсь в мир backend-разработки на Python. Мне интересны алгоритмы, архитектура приложений и оптимизация производительности серверных решений.
 
-<!--
-**OxMelnik/OxMelnik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Здесь ты найдёшь мои учебные проекты, эксперименты и небольшие сервисы, созданные мной.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔎 Сейчас изучаю:
+
+- Flask и FastAPI для создания RESTful-сервисов
+- SQLAlchemy и PostgreSQL для взаимодействия с базами данных
+- Оптимизацию запросов и кэширование
+- Асинхронное программирование и многопоточность
+
+---
+
+### 🔍 Основные технологии и навыки:
+
+- Язык программирования: Python
+- Backend фреймворки: Flask, FastAPI
+- Базы данных: PostgreSQL, SQLite
+- Серверные решения: Nginx, uWSGI
+- Облачные платформы: AWS, Google Cloud Platform
+
+---
+
+### 🌍 Связаться со мной:
+
+- Email: fluger5758@gmail.com
+- Telegram: @ox_melnik
+
+---
+
+Буду рада обсудить идеи проектов, получить обратную связь и обменяться опытом с коллегами по ремеслу. Спасибо, что посетили мой профиль! 😉
